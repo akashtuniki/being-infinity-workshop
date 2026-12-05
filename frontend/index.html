@@ -1,13 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="index.css">
-    <title>Document</title>
 </head>
 <body>
-    <h1>Hello From Akash</h1> 
+    <div id="navbar">
+        <a href="/" target="_blank"></a>
+        <a href="leetcode-stats.html" target="_blank">Leetcode Stats</a>
+        <a href="codeforces-stats.html" target="_blank">Codeforces Stats</a>
+        <a href="ask-gemini.html" target="_blank">Ask Gemini</a>
+        <a href="quio-posts.html" target="_blank">Quio Posts</a>
+    </div>
+    <div id="card" align="center">
+     <img src="john.png" alt="userimage" id="user-image">
+     <h5 id="user-name">Tunuki Akash</h5>
+     <p id="user-gender">Male</p>
+     <button onclick="toggleUser()">Toggle User</button><br><br>
+     <button onclick="randomUser()">Random User</button>
+    </div>
     <script src="index.js"></script>
 </body>
 </html>
